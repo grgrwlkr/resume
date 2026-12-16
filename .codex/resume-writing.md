@@ -1,6 +1,6 @@
 # Resume prose
 
-Read before changing resume prose, headings, skills, certifications or positioning. Applies to drafts and matching landing content.
+Apply to drafts and corresponding landing content. Keep each claim traceable to the master and show only substantiated impact.
 
 ## Resume writing standards
 
@@ -26,7 +26,6 @@ Read before changing resume prose, headings, skills, certifications or positioni
 - When certifications exist, add a `## Certifications` / `## Сертификации` section
   between Education and Languages in both drafts.
 
-
 ## Russian-language drafts
 
 - Keep headings, placeholders, and narrative text in Russian.
@@ -35,6 +34,4 @@ Read before changing resume prose, headings, skills, certifications or positioni
   forced translation.
 - For role names, prefer `Русский title (English title)` when it improves
   searchability. Use the spelling `Team Lead` (not `Teamlead`).
-- English drafts stay fully English; Russian drafts stay fully Russian. User-facing
-  chat stays in Russian.
-
+- Keep the languages distinct apart from the Russian exceptions above. Use Russian in user-facing chat unless the user requests another language.
