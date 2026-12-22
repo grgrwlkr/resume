@@ -1,6 +1,6 @@
 # Resume workspace
 
-_Last updated: 2026-12-17 +0300_
+_Last updated: 2026-12-22 +0300_
 
 ## Deliverables
 
@@ -15,6 +15,8 @@ Identify the requested change and which outputs it affects. The factual source i
 ## Acceptance
 
 Compare the changed dates, names, evidence, metrics and tense in both languages against the master. Repair inconsistencies at their source and check all affected outputs again. Keep editorial choices separate from unresolved facts. Landing, PDF and share-card changes also follow [docs/AGENTS.md](docs/AGENTS.md).
+
+Review the final Russian and English copy as a recruiter would see it. Keep internal verification notes, source disputes and editing instructions out of public outputs. If evidence is missing, retain the question in the master and the placeholder in the draft. Flag the affected claim before publication.
 
 ## File placement
 
